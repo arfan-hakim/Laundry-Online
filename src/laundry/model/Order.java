@@ -1,0 +1,70 @@
+package laundry.model;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Order {
+    private int orderId;
+    private Customer customer;
+    private boolean isMember;
+    private List<OrderItem> items;
+    private String date;
+    private OrderStatus status;
+
+    public Order(int orderId, Customer customer, boolean isMember, String date) {
+        this.orderId = orderId;
+        this.customer = customer;
+        this.isMember = isMember;
+        this.date = date;
+        this.status = OrderStatus.PENDING;
+        this.items = new ArrayList<>();
+    }
+
+    public void addItem(LaundryItem item, int quantity) {
+        items.add(new OrderItem(item, quantity));
+    }
+
+    public List<OrderItem> getItems() {
+        return items;
+    }
+
+    public double getTotalPrice() {
+        double total = 0;
+
+        for (OrderItem oi : items) {
+            total += oi.getSubtotal();
+        }
+
+        // Diskon otomatis jika member
+        if (isMember) {
+            total *= 0.90; // diskon 10%
+        }
+
+        return total;
+    }
+
+    public OrderStatus getStatus() {
+        return status;
+    }
+
+    public void setStatus(OrderStatus status) {
+        this.status = status;
+    }
+
+    @Override
+    public String toString() {
+        return "Order #" + orderId +
+                "\nCustomer: " + customer.getName() +
+                "\nStatus: " + status +
+                "\nTotal Harga: " + getTotalPrice();
+    }
+
+    public boolean isMember() {
+    return isMember;
+}
+
+public int getOrderId() {
+    return orderId;
+}
+}
+

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/ui/AppLauncher.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/model/User.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/model/Customer.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/model/Employee.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/model/LaundryItem.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/model/Kiloan.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/model/Satuan.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/model/OrderItem.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/model/Order.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/model/OrderStatus.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/manager/OrderManager.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/manager/IDGenerator.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/manager/PriceCalculator.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/service/PaymentMethod.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/service/CashPayment.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/ui/MainMenu.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/ui/CustomerMenu.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/ui/EmployeeMenu.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/ui/NewOrderForm.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/ui/UpdateStatusForm.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/ui/OrderListForm.java</file>
+        </group>
+    </open-files>
+</project-private>
