@@ -20,7 +20,7 @@ public class OrderManager {
     // Cari pesanan berdasarkan ID
     public Order getOrderById(int orderId) {
         for (Order o : orders) {
-            if (o.getOrderId() == orderId) {   // getOrderId harus ada di Order.java
+            if (o.getOrderId() == orderId) {   
                 return o;
             }
         }
@@ -46,7 +46,6 @@ public class OrderManager {
         return false;
     }
 
-    // OPTIONAL: Cari order berdasarkan status (berguna di GUI)
     public List<Order> getOrdersByStatus(OrderStatus status) {
         List<Order> result = new ArrayList<>();
         for (Order o : orders) {

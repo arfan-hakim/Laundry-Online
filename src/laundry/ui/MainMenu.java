@@ -1,34 +1,51 @@
 package laundry.ui;
 
 import java.util.Scanner;
+import laundry.manager.OrderManager;
 
 public class MainMenu {
 
+    private final Scanner sc = new Scanner(System.in);
+    private final OrderManager orderManager;
+
+    public MainMenu(OrderManager manager) {
+        this.orderManager = manager;
+    }
+
     public void show() {
-        Scanner sc = new Scanner(System.in);
-        int choice;
+        int pilih;
 
         do {
             System.out.println("\n=== LAUNDRY MANAGEMENT SYSTEM ===");
-            System.out.println("1. Customer Menu");
-            System.out.println("2. Employee Menu");
+            System.out.println("1. Buat Pesanan Baru");
+            System.out.println("2. Lihat Daftar Pesanan");
+            System.out.println("3. Update Status Pesanan");
             System.out.println("0. Exit");
             System.out.print("Pilih: ");
-            choice = sc.nextInt();
+            pilih = sc.nextInt();
+            sc.nextLine();
 
-            switch (choice) {
-                case 1:
-                    new CustomerMenu().show();
-                    break;
-                case 2:
-                    new EmployeeMenu().show();
-                    break;
-                case 0:
-                    System.out.println("Keluar...");
-                    break;
-                default:
-                    System.out.println("Pilihan tidak valid!");
+            switch (pilih) {
+                case 1 -> {
+                    NewOrderForm form = new NewOrderForm(orderManager);
+                    form.show();
+                }
+
+                case 2 -> {
+                    OrderListForm listForm = new OrderListForm(orderManager);
+                    listForm.show();
+                }
+
+                case 3 -> {
+                    UpdateStatusForm updateForm = new UpdateStatusForm(orderManager);
+                    updateForm.show();
+                }
+
+                case 0 -> System.out.println("Keluar...");
+
+                default -> System.out.println("Pilihan tidak valid!");
             }
-        } while (choice != 0);
+
+        } while (pilih != 0);
     }
 }

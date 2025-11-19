@@ -5,5 +5,5 @@ public enum OrderStatus {
     IN_PROGRESS,    // Sedang dikerjakan (dicuci / disetrika)
     COMPLETED,      // Sudah selesai
     PAID,           // Sudah dibayar
-    CANCELED        // Pesanan dibatalkan
+    CANCELED,        // Pesanan dibatalkan
 }

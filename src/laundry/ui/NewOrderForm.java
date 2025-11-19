@@ -28,7 +28,8 @@ public class NewOrderForm {
 
         Customer cust = new Customer(id, name, phone, address);
 
-        int orderId = Integer.parseInt(IDGenerator.generateId());
+        int orderId;
+        orderId = IDGenerator.generateOrderId();
         Order order = new Order(orderId, cust, "Today");
 
         int opt;

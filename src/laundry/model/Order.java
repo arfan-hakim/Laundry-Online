@@ -20,8 +20,26 @@ public class Order {
         this.items = new ArrayList<>();
     }
 
+    public Order(int orderId, Customer cust, String today) {
+    this.orderId = orderId;
+    this.customer = cust;
+    this.date = today;
+    this.isMember = false;
+    this.status = OrderStatus.PENDING;
+    this.items = new ArrayList<>(); 
+}
+
+
     public void addItem(LaundryItem item, int quantity) {
         items.add(new OrderItem(item, quantity));
+    }
+    
+    public void addItem(Satuan satuan) {
+    this.items.add(new OrderItem(satuan, satuan.getQuantity()));
+}
+    
+     public void addItem(Kiloan kiloan) {
+    this.items.add(new OrderItem(kiloan, 1));
     }
 
     public List<OrderItem> getItems() {
@@ -60,11 +78,11 @@ public class Order {
     }
 
     public boolean isMember() {
-    return isMember;
-}
+        return isMember;
+    }
 
-public int getOrderId() {
-    return orderId;
-}
+    public int getOrderId() {
+        return orderId;
+    }
 }
 
