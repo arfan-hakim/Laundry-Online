@@ -10,6 +10,7 @@ public class Order {
     private List<OrderItem> items;
     private String date;
     private OrderStatus status;
+    private PaymentStatus paymentStatus = PaymentStatus.UNPAID;
 
     public Order(int orderId, Customer customer, boolean isMember, String date) {
         this.orderId = orderId;
@@ -84,5 +85,24 @@ public class Order {
     public int getOrderId() {
         return orderId;
     }
+
+    public PaymentStatus getPaymentStatus() {
+        return paymentStatus;
+}
+
+    public void setPaymentStatus(PaymentStatus status) {
+        this.paymentStatus = status;
+}
+
+    public double getTotal() {
+    double total = 0;
+
+    for (OrderItem item : items) {
+        total += item.getSubtotal();
+    }
+
+    return total;
+}
+
 }
 

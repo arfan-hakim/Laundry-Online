@@ -14,8 +14,6 @@
             <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/model/Order.java</file>
             <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/model/OrderStatus.java</file>
             <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/manager/OrderManager.java</file>
-            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/manager/IDGenerator.java</file>
-            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/manager/PriceCalculator.java</file>
             <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/service/PaymentMethod.java</file>
             <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/service/CashPayment.java</file>
             <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/ui/MainMenu.java</file>
@@ -23,6 +21,10 @@
             <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/ui/UpdateStatusForm.java</file>
             <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/ui/OrderListForm.java</file>
             <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/data/OrderDatabase.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/service/QrisPayment.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/ui/PaymentForm.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/model/PaymentStatus.java</file>
+            <file>file:/C:/kuliah/Kuliah/semester%203/OOP/Praktikum/program/UAS/LaundryApp/src/laundry/manager/IDGenerator.java</file>
         </group>
     </open-files>
 </project-private>

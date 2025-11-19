@@ -20,6 +20,7 @@ public class MainMenu {
             System.out.println("1. Buat Pesanan Baru");
             System.out.println("2. Lihat Daftar Pesanan");
             System.out.println("3. Update Status Pesanan");
+            System.out.println("4. Pembayaran");
             System.out.println("0. Exit");
             System.out.print("Pilih: ");
             pilih = sc.nextInt();
@@ -40,6 +41,8 @@ public class MainMenu {
                     UpdateStatusForm updateForm = new UpdateStatusForm(orderManager);
                     updateForm.show();
                 }
+                
+                case 4 -> new PaymentForm(orderManager).show();
 
                 case 0 -> System.out.println("Keluar...");
 

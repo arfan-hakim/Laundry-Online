@@ -12,7 +12,7 @@ public class OrderManager {
         orders.add(order);
     }
 
-    // Ambil semua pesanan (read-only, aman untuk GUI)
+    // Ambil semua pesanan
     public List<Order> getAllOrders() {
         return Collections.unmodifiableList(orders);
     }
@@ -20,14 +20,14 @@ public class OrderManager {
     // Cari pesanan berdasarkan ID
     public Order getOrderById(int orderId) {
         for (Order o : orders) {
-            if (o.getOrderId() == orderId) {   
+            if (o.getOrderId() == orderId) {
                 return o;
             }
         }
         return null;
     }
 
-    // Update status pesanan
+    // Update status pesanan (PENDING, PROCESSING, COMPLETED)
     public boolean updateStatus(int orderId, OrderStatus newStatus) {
         Order order = getOrderById(orderId);
         if (order != null) {
@@ -46,6 +46,7 @@ public class OrderManager {
         return false;
     }
 
+    // Filter berdasarkan status pesanan
     public List<Order> getOrdersByStatus(OrderStatus status) {
         List<Order> result = new ArrayList<>();
         for (Order o : orders) {
@@ -54,5 +55,48 @@ public class OrderManager {
             }
         }
         return result;
+    }
+
+    // ===========================
+    //      FITUR PEMBAYARAN
+    // ===========================
+    
+    // Set pesanan menjadi dibayar
+    public boolean payOrder(int orderId) {
+        Order order = getOrderById(orderId);
+        if (order != null && order.getPaymentStatus() == PaymentStatus.UNPAID) {
+            order.setPaymentStatus(PaymentStatus.PAID);
+            return true;
+        }
+        return false;
+    }
+
+    // Ambil semua pesanan yang belum dibayar
+    public List<Order> getUnpaidOrders() {
+        List<Order> result = new ArrayList<>();
+        for (Order o : orders) {
+            if (o.getPaymentStatus() == PaymentStatus.UNPAID) {
+                result.add(o);
+            }
+        }
+        return result;
+    }
+
+    // Ambil semua pesanan yang sudah dibayar
+    public List<Order> getPaidOrders() {
+        List<Order> result = new ArrayList<>();
+        for (Order o : orders) {
+            if (o.getPaymentStatus() == PaymentStatus.PAID) {
+                result.add(o);
+            }
+        }
+        return result;
+    }
+
+    public Order findOrderById(int id) {
+        return orders.stream()
+                .filter(o -> o.getOrderId() == id)
+                .findFirst()
+                .orElse(null);
     }
 }

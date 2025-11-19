@@ -17,8 +17,4 @@ public class Kiloan extends LaundryItem {
     public double calculatePrice() {
         return weight * PRICE_PER_KG;
     }
-
-    public Object getId() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
-    }
 }

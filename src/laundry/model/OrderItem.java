@@ -15,7 +15,7 @@ public class OrderItem {
         }
 
         this.item = item;
-        this.subtotal = item.calculatePrice() * this.quantity;
+        this.subtotal = item.calculatePrice();
     }
 
     public LaundryItem getItem() {

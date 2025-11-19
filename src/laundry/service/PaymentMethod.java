@@ -1,5 +1,7 @@
 package laundry.service;
 
+import laundry.model.Order;
+
 public interface PaymentMethod {
-    void pay(double amount);
+    boolean processPayment(Order order);
 }
